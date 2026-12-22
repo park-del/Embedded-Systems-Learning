@@ -1,0 +1,29 @@
+{
+  "current_version": "v1.6.1",
+  "releases": [
+    {
+      "version": "v1.5.0",
+      "file": "gateway_app_v1.5.0.bin",
+      "size": 101032,
+      "sha256": "57423aa4085c1dc00e774f93eec5ae251965ec86c707038e20f5312b5046b27d",
+      "target": "stm32f407zg",
+      "application_base": "0x08010000"
+    },
+    {
+      "version": "v1.6.1",
+      "file": "gateway_app_v1.6.1.bin",
+      "size": 197484,
+      "sha256": "7b53efff37116a1278d543198fef38a4d7d62d09ecfd833bf1702d8ae57531bf",
+      "target": "stm32f407zg",
+      "application_base": "0x08010000"
+    }
+  ],
+  "bootloader": {
+    "file": "gateway_bootloader.bin",
+    "base": "0x08000000",
+    "size": 17204,
+    "sha256": "49f07a216a9ff55c913d6e83d94061f6938728e1de852fe05a824ea091c47b7c",
+    "build_verified": true,
+    "hardware_tested_this_delivery": false
+  }
+}

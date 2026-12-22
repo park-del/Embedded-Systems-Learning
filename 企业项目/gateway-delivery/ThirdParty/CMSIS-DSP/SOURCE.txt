@@ -1,0 +1,4 @@
+CMSIS Pack 5.0.1; CMSIS-DSP 1.5.1.
+Copied without source edits from installed ARM pack.
+Firmware: ARMCC5 little-endian Cortex-M4F archive.
+Host: original C functions plus test-only bit-reversal portability adapter.

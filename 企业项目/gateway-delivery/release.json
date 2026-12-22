@@ -1,0 +1,16 @@
+{
+  "version": "v1.6.1",
+  "final_delivery": true,
+  "entry_project": "CubeMX/MDK-ARM/ExplorerF407V2.uvprojx",
+  "bootloader_project": "CubeMX/MDK-ARM/Bootloader.uvprojx",
+  "target": "ExplorerF407V2",
+  "firmware_catalog": "firmware/releases.json",
+  "history_data_included": false,
+  "firmware_provenance": "Keil ARMCC5 rebuild from delivery source using network placeholders.",
+  "hardware_validation_this_delivery": false,
+  "source_configuration": "App/Inc/gw_config.h",
+  "base_version": "v1.6.0",
+  "signal_schema": 2,
+  "backend_version": "v1.6.1",
+  "git_history_sanitized": true
+}
